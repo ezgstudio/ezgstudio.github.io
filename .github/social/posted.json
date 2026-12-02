@@ -43,5 +43,15 @@
     "media_id": "18120278726039960",
     "posted_at": "2026-12-01T02:32:08+00:00",
     "url": "https://www.instagram.com/p/DgY6fUDkhIV/"
+  },
+  "situ-map": {
+    "uri": "at://did:plc:ro53ldxc35vgfxmbyfq2vegp/app.bsky.feed.post/3n3pc7siznq2d",
+    "url": "https://bsky.app/profile/ezgstudio.bsky.social/post/3n3pc7siznq2d",
+    "posted_at": "2026-12-02T17:33:45+00:00"
+  },
+  "instagram:situ-map": {
+    "media_id": "18476425297187619",
+    "posted_at": "2026-12-02T17:33:46+00:00",
+    "url": "https://www.instagram.com/p/DgdGd-EjQOQ/"
   }
 }
