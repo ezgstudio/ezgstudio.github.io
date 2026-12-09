@@ -73,5 +73,15 @@
     "media_id": "18172168135472533",
     "posted_at": "2026-12-07T22:59:38+00:00",
     "url": "https://www.instagram.com/p/DgqjvBsDOiS/"
+  },
+  "situ-label": {
+    "uri": "at://did:plc:ro53ldxc35vgfxmbyfq2vegp/app.bsky.feed.post/3n4bc2n742q2w",
+    "url": "https://bsky.app/profile/ezgstudio.bsky.social/post/3n4bc2n742q2w",
+    "posted_at": "2026-12-09T21:18:46+00:00"
+  },
+  "instagram:situ-label": {
+    "media_id": "18109998941649946",
+    "posted_at": "2026-12-09T21:18:48+00:00",
+    "url": "https://www.instagram.com/p/DgvhyPOl8_y/"
   }
 }
