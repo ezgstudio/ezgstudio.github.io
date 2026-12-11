@@ -83,5 +83,15 @@
     "media_id": "18109998941649946",
     "posted_at": "2026-12-09T21:18:48+00:00",
     "url": "https://www.instagram.com/p/DgvhyPOl8_y/"
+  },
+  "folio-value": {
+    "uri": "at://did:plc:ro53ldxc35vgfxmbyfq2vegp/app.bsky.feed.post/3n4gbzrsars2u",
+    "url": "https://bsky.app/profile/ezgstudio.bsky.social/post/3n4gbzrsars2u",
+    "posted_at": "2026-12-11T21:01:36+00:00"
+  },
+  "instagram:folio-value": {
+    "media_id": "18048818933842112",
+    "posted_at": "2026-12-11T21:01:38+00:00",
+    "url": "https://www.instagram.com/p/Dg0paM2D42Y/"
   }
 }
