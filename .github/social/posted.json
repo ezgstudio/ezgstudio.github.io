@@ -103,5 +103,15 @@
     "media_id": "18111798989356533",
     "posted_at": "2026-12-15T05:19:05+00:00",
     "url": "https://www.instagram.com/p/Dg9QuTtjKLk/"
+  },
+  "folio-events": {
+    "uri": "at://did:plc:ro53ldxc35vgfxmbyfq2vegp/app.bsky.feed.post/3n4sx27bvb626",
+    "url": "https://bsky.app/profile/ezgstudio.bsky.social/post/3n4sx27bvb626",
+    "posted_at": "2026-12-16T21:49:36+00:00"
+  },
+  "instagram:folio-events": {
+    "media_id": "18130512067909223",
+    "posted_at": "2026-12-16T21:49:38+00:00",
+    "url": "https://www.instagram.com/p/DhBm4MYGwe2/"
   }
 }
