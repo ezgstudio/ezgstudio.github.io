@@ -153,5 +153,15 @@
     "media_id": "18102695123451139",
     "posted_at": "2026-12-26T18:56:35+00:00",
     "url": "https://www.instagram.com/p/DhbDBqqCfTC/"
+  },
+  "folio-new-additions": {
+    "uri": "at://did:plc:ro53ldxc35vgfxmbyfq2vegp/app.bsky.feed.post/3n5r7i5ustq25",
+    "url": "https://bsky.app/profile/ezgstudio.bsky.social/post/3n5r7i5ustq25",
+    "posted_at": "2026-12-28T22:40:26+00:00"
+  },
+  "instagram:folio-new-additions": {
+    "media_id": "18173482348481569",
+    "posted_at": "2026-12-28T22:40:28+00:00",
+    "url": "https://www.instagram.com/p/DhgmPBPjZaJ/"
   }
 }
