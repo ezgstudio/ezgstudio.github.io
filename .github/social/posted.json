@@ -163,5 +163,15 @@
     "media_id": "18173482348481569",
     "posted_at": "2026-12-28T22:40:28+00:00",
     "url": "https://www.instagram.com/p/DhgmPBPjZaJ/"
+  },
+  "studio-year-end": {
+    "uri": "at://did:plc:ro53ldxc35vgfxmbyfq2vegp/app.bsky.feed.post/3n5w42mldwc23",
+    "url": "https://bsky.app/profile/ezgstudio.bsky.social/post/3n5w42mldwc23",
+    "posted_at": "2026-12-30T21:22:29+00:00"
+  },
+  "instagram:studio-year-end": {
+    "media_id": "18162918088516863",
+    "posted_at": "2026-12-30T21:22:31+00:00",
+    "url": "https://www.instagram.com/p/Dhlm5-JCVHc/"
   }
 }
